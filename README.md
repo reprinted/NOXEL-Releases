@@ -9,7 +9,7 @@ Download NOXEL for Windows 10/11 x64. NOXEL lets you switch display modes, adjus
 
 [Release notes and all assets](https://github.com/reprinted/NOXEL-Releases/releases/latest) · [Source code and documentation](https://github.com/reprinted/NOXEL)
 
-**Latest stable release: [v1.1.0](https://github.com/reprinted/NOXEL-Releases/releases/tag/v1.1.0)**
+**Latest stable release: [v1.1.1](https://github.com/reprinted/NOXEL-Releases/releases/tag/v1.1.1)**
 
 New in v1.1.0: emergency recovery, monitor controls, RGB curves, LUT Approximation (Beta), Gaming Safety Mode and redesigned Settings with search. See the release notes for hardware requirements and known limitations.
 
