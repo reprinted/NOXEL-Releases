@@ -15,6 +15,10 @@ New in v1.1.0: emergency recovery, monitor controls, RGB curves, LUT Approximati
 
 Follow [NOXEL on Telegram](https://t.me/noxelhome) for development logs and release announcements. GitHub remains the official download source.
 
+[![Latest release](https://img.shields.io/github/v/release/reprinted/NOXEL-Releases?color=7065ce)](https://github.com/reprinted/NOXEL-Releases/releases/latest) [![Release asset downloads](https://img.shields.io/github/downloads/reprinted/NOXEL-Releases/total?label=release%20asset%20downloads&color=7065ce)](https://github.com/reprinted/NOXEL-Releases/releases) [![Telegram](https://img.shields.io/badge/Telegram-Development%20updates-229ED9?logo=telegram&logoColor=white)](https://t.me/noxelhome)
+
+[View the new interface screenshots](https://github.com/reprinted/NOXEL#app-preview).
+
 ## Other release assets
 
 | File | Purpose |
