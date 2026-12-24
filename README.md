@@ -9,15 +9,15 @@ Download NOXEL for Windows 10/11 x64. NOXEL lets you switch display modes, adjus
 
 [Release notes and all assets](https://github.com/reprinted/NOXEL-Releases/releases/latest) · [Source code and documentation](https://github.com/reprinted/NOXEL)
 
-**Latest stable release: [v1.1.1](https://github.com/reprinted/NOXEL-Releases/releases/tag/v1.1.1)**
+**Latest stable release: [v1.3.0](https://github.com/reprinted/NOXEL-Releases/releases/tag/v1.3.0)**
 
-New in v1.1.0: emergency recovery, monitor controls, RGB curves, LUT Approximation (Beta), Gaming Safety Mode and redesigned Settings with search. See the release notes for hardware requirements and known limitations.
+v1.3.0 introduces a redesigned interface, a new sidebar and dedicated Game Profiles and Updates pages, the Signal intro, a sample-image comparison preview, display orientation controls, custom picture and GIF backgrounds, and game icons in profiles. See the [full release notes](https://github.com/reprinted/NOXEL-Releases/releases/tag/v1.3.0) for details and known limitations.
 
 Follow [NOXEL on Telegram](https://t.me/noxelhome) for development logs and release announcements. GitHub remains the official download source.
 
 [![Latest release](https://img.shields.io/github/v/release/reprinted/NOXEL-Releases?color=7065ce)](https://github.com/reprinted/NOXEL-Releases/releases/latest) [![Release asset downloads](https://img.shields.io/github/downloads/reprinted/NOXEL-Releases/total?label=release%20asset%20downloads&color=7065ce)](https://github.com/reprinted/NOXEL-Releases/releases) [![Telegram](https://img.shields.io/badge/Telegram-Development%20updates-229ED9?logo=telegram&logoColor=white)](https://t.me/noxelhome)
 
-[View the new interface screenshots](https://github.com/reprinted/NOXEL#app-preview).
+[View the NOXEL v1.3.0 interface screenshots](https://github.com/reprinted/NOXEL#screenshots).
 
 ## Other release assets
 
