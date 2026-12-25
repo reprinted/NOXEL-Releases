@@ -9,9 +9,9 @@ Download NOXEL for Windows 10/11 x64. NOXEL lets you switch display modes, adjus
 
 [Release notes and all assets](https://github.com/reprinted/NOXEL-Releases/releases/latest) · [Source code and documentation](https://github.com/reprinted/NOXEL)
 
-**Latest stable release: [v1.3.0](https://github.com/reprinted/NOXEL-Releases/releases/tag/v1.3.0)**
+**Latest stable release: [v1.3.1](https://github.com/reprinted/NOXEL-Releases/releases/tag/v1.3.1)**
 
-v1.3.0 introduces a redesigned interface, a new sidebar and dedicated Game Profiles and Updates pages, the Signal intro, a sample-image comparison preview, display orientation controls, custom picture and GIF backgrounds, and game icons in profiles. See the [full release notes](https://github.com/reprinted/NOXEL-Releases/releases/tag/v1.3.0) for details and known limitations.
+v1.3.1 fixes the "Native host did not respond" start-up error, makes updating one click with downloads that continue after a dropped connection, and simplifies the installer. See the [full release notes](https://github.com/reprinted/NOXEL-Releases/releases/tag/v1.3.1) for details.
 
 Follow [NOXEL on Telegram](https://t.me/noxelhome) for development logs and release announcements. GitHub remains the official download source.
 
